@@ -23,7 +23,7 @@
 - 🧠 Practical real-world projects   
 --- 
    
-## 🙌 Author
+## 🙌 Author 
 
 **Balavignesh A** 
 💼 Frontend Developer 
